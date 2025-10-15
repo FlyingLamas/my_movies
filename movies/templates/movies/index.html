@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+    My Movies
+{% endblock %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static 'movies/index.css' %}"/>
+{% endblock %}
+
+
+{% block content %}
+    <h1>All Movies</h1>
+    <h2>Movies I Watched and would Recommend!</h2>
+    <section id = "movies">
+        {% for movie in all_movies %}
+            <li>
+                <a href = {% url "movie-detail-name" movie.slug %}>
+                    {{ movie.title }}({{ movie.year }})
+                </a>
+            </li>
+        {% endfor %}
+    </section>
+
+{% endblock %}
+
+

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+    My Movies
+{% endblock %}
+
+{% block css_files %}
+    <link rel="stylesheet" href="{% static 'movies/index.css' %}">
+{% endblock %}
+
+
+{% block content %}
+    <h1>{{ movie.title }}</h1>
+    <section id = "para">
+        Released in {{ movie.year }}
+    </section>
+
+    <a id="back-button" href="{% url 'my-movies-name' %}">
+        All Movies
+    </a>
+
+{% endblock %}
+
+

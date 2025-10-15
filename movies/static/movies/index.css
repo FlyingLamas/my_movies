@@ -1,0 +1,28 @@
+body {
+    background-color: #ECEEDF;
+}
+
+h1 {
+    color: #253900;
+    font-size: 3rem;
+    text-align: center;
+}
+
+h2 {
+    color: #253900;
+    font-size: 2rem;
+    text-align: center;
+    padding: 0;
+}
+
+#movies li {
+    margin-bottom: 10px;
+    margin-left: 100px;
+    color: black;
+    font-size: 1.4rem;
+    list-style: none;
+}
+
+
+
+

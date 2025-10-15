@@ -1,0 +1,29 @@
+body {
+    background-color: #ECEEDF;
+}
+
+h1 {
+    color: #253900;
+    font-size: 3rem;
+}
+
+#para {
+    color: #253900;
+    font-size: 5rem;
+    text-align: center;
+    padding: 0;
+}
+
+#back-button {
+    display: inline-block;
+    margin-bottom: 10px;
+    margin-left: 100px;
+    padding: 8px 12px;
+    background: #ccc;
+    color: black;
+    font-size: 1.4rem;
+    text-decoration: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
